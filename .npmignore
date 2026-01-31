@@ -1,0 +1,9 @@
+src
+install.sh
+tsconfig.json
+jest.config.js
+.env*
+docker-compose.yml
+Dockerfile
+.github
+.git
